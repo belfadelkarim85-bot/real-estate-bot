@@ -7,8 +7,9 @@ app = Flask(__name__)
 # ==========================================
 # إعدادات Supabase
 # ==========================================
-SUPABASE_URL = "https://hkphcziaafixdpjdzamc.supabase.co"
-SUPABASE_KEY = "sb_publishable_Soe3d0ttx5Sul8ESUGfJ5w_ep41oVAU"
+import os
+SUPABASE_URL = os.environ.get("SUPABASE_URL", "https://hkphcziaafixdpjdzamc.supabase.co")
+SUPABASE_KEY = os.environ.get("SUPABASE_KEY", "sb_publishable_Soe3d0ttx5Sul8ESUGfJ5w_ep41oVAU")
 
 # ==========================================
 # إعدادات واتساب (ستملأها لاحقاً)
